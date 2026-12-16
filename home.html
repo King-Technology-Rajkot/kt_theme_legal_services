@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+
+<body>
+
+  <nav class="bg-[#443f55] px-6 py-4 fixed top-0 left-0 w-full z-50 shadow-lg">
+    <div class="flex items-center justify-between md:max-w-6xl">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-3">
+        <div
+          class="w-8 h-8 rounded-full border-2 border-black flex items-center justify-center bg-black text-white font-bold">
+          A
+        </div>
+        <h1 class="text-white text-lg font-medium">Aurelia Legal Chambers</h1>
+      </div>
+
+      <!-- Desktop Menu -->
+      <ul class="hidden md:flex gap-10 text-white text-sm font-medium">
+        <li><a href="#home" class="hover:text-gray-300">HOME</a></li>
+        <li><a href="#aboutus" class="hover:text-gray-300">ABOUT US</a></li>
+        <li><a href="#service" class="hover:text-gray-300">SERVICES</a></li>
+        <li><a href="#team" class="hover:text-gray-300">TEAM</a></li>
+        <li><a href="#contact" class="hover:text-gray-300">CONTACT</a></li>
+      </ul>
+
+      <!-- Hamburger -->
+      <button id="menuBtn" class="md:hidden text-white text-2xl">
+        ☰
+      </button>
+
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu"
+      class="md:hidden hidden flex-col bg-[#443f55] w-full px-6 py-6 space-y-5 text-white text-base font-medium border-t border-gray-600">
+
+      <a href="#home" class="block hover:text-[#b79a7b] transition">HOME</a>
+
+      <a href="#aboutus" class="block hover:text-[#b79a7b] transition">
+        ABOUT US
+      </a>
+
+      <a href="#service" class="block hover:text-[#b79a7b] transition">
+        SERVICES
+      </a>
+
+      <a href="#team" class="block hover:text-[#b79a7b] transition">
+        TEAM
+      </a>
+
+      <a href="#contact" class="block hover:text-[#b79a7b] transition">
+        CONTACT
+      </a>
+    </div>
+  </nav>
+
+
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center px-4 md:px-20 bg-[#443f55]" id="home">
+
+    <div class="grid md:grid-cols-2 items-center w-full gap-10">
+
+      <!-- Left Text -->
+      <div class="text-white text-center md:text-left">
+
+        <h2 class="text-2xl sm:text-3xl md:text-6xl font-bold mb-4 sm:mb-6">
+          Aurelia Chambers
+        </h2>
+
+        <h1 class="text-4xl sm:text-5xl md:text-9xl font-bold mb-8 md:mb-10">
+          Advocate
+        </h1>
+
+        <a href="#"
+          class="bg-[#9b806f] px-8 sm:px-12 py-3 tracking-[4px] sm:tracking-[6px] text-xs sm:text-sm inline-block md:ml-[100px]">
+          WWW.PANSARA.CO.IN
+        </a>
+      </div>
+      <!-- Right Animation -->
+      <img src="./src/Picture1.gif" alt="Animation" class="w-full h-auto" />
+    </div>
+  </section>
+
+
+  <!-- About Section -->
+  <section class="bg-[#443f55] py-16 px-6 md:px-20" id="aboutus">
+
+    <div class="grid md:grid-cols-2 items-center gap-10">
+
+      <!-- Left Image -->
+      <div class="flex justify-center md:justify-start">
+        <img src="./src/i1.jpg" class="w-[280px] sm:w-[350px] md:w-[450px] object-contain">
+      </div>
+
+      <!-- Right Content -->
+      <div class="text-white text-center md:text-left">
+
+        <h2 class="text-4xl md:text-6xl font-400 mb-4">
+          About Us
+        </h2>
+
+        <div class="w-16 h-[2px] bg-[#9b806f] mx-auto md:mx-0 mb-6"></div>
+
+        <p class="text-sm md:text-base leading-7 text-gray-200 max-w-xl font-400 ">
+          I am an advocate with a degree in law obtained in 2013 and have been actively involved
+          in the field since then. Initially, I worked as a junior under another advocate for six years.
+          In September 2016, I started my own office, initially renting space. Over time, as our work
+          increased and our team grew, we gained valuable experience and learned new things.
+
+          By 2019, we shifted to our own office, which is currently located near Balaji Hall.
+          Presently, I have a team of three dedicated individuals and three fellow advocates
+          collaborating with me.
+        </p>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="px-6 py-16 bg-[#443f55]">
+
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10">
+
+      <!-- LEFT SIDE -->
+      <div>
+
+        <!-- Title -->
+        <div class="mb-12">
+          <h2 class="text-4xl font-semibold text-white">Our Vision</h2>
+          <div class="w-20 h-[2px] bg-[#b79a7b] mt-4"></div>
+        </div>
+
+        <div class="space-y-10">
+
+          <!-- Item -->
+          <div class="flex gap-6">
+            <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+              01
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold mb-2 text-white">
+                Client Empowerment and Education:
+              </h3>
+              <p class="text-gray-300">
+                To become the premier authority in property law, setting the standard for excellence in legal advice and
+                representation, and fostering a fair and transparent real estate market.
+              </p>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="flex gap-6">
+            <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+              02
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold mb-2 text-white">
+                Excellence in Property Law:
+              </h3>
+              <p class="text-gray-300">
+                High-Quality Services: Deliver top-tier legal services tailored to each client's unique needs, ensuring
+                thorough due diligence and risk assessment in property transactions..
+              </p>
+            </div>
+          </div>
+
+          <!-- Item -->
+          <div class="flex gap-6">
+            <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+              03
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold mb-2 text-white">
+                Innovation and Adaptability:
+              </h3>
+              <p class="text-gray-300">
+                Technology Integration: Utilize cutting-edge technology for efficient case management, property
+                valuation analysis, and legal research, providing clients with faster and more accurate services.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div>
+        <img src="./src/i1.jpg" class="w-full h-full object-cover rounded" />
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#443f55]  px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Image -->
+      <div>
+        <img src="./src/our-vission-img.jpg" alt="Mission" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Right Content -->
+      <div>
+
+        <!-- Title -->
+        <h2 class="text-5xl text-white font-serif mb-4">Our Mission</h2>
+        <div class="w-24 h-[2px] bg-[#b79a7b] mb-10"></div>
+
+        <!-- Items -->
+        <div class="space-y-10">
+
+          <!-- Item 1 -->
+          <div class="flex gap-6">
+            <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+              01
+            </div>
+            <p class="text-gray-200 font-semibold">
+              Offer a full spectrum of property legal services including due diligence, contract review, dispute
+              resolution, and compliance checks.
+            </p>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="flex gap-6">
+            <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+              02
+            </div>
+            <p class="text-gray-200 font-semibold">
+              Deliver accurate, timely, and strategic legal advice tailored to each client’s specific property needs and
+              goals.
+            </p>
+          </div>
+          <!-- Item 3 -->
+          <div class="flex gap-6">
+            <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+              03
+            </div>
+            <p class="text-gray-200 font-semibold">
+              Protect clients’ property investments and help them maximize their value and returns.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#443f55] py-20">
+
+    <div class="max-w-4xl mx-auto text-center">
+
+      <h2 class="text-5xl text-white font-serif">
+        Our Project
+      </h2>
+
+      <div class="w-20 h-[2px] bg-[#a8896e] mx-auto my-6"></div>
+
+      <p class="text-white text-sm">
+        We are the legal advisors for this project.
+      </p>
+
+    </div>
+
+  </section>
+
+  <div class="bg-[#443f55] ">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-[#a8896e] hover:scale-105 transition duration-500" data-aos="fade-up">
+
+        <img src="./src/project-1.jpg" class="w-full h-[320px] object-cover">
+
+        <div class="text-center text-white py-8 px-6">
+
+          <h3 class="text-xl font-semibold mb-2">
+            Pipaliya Empire
+          </h3>
+
+          <p class="text-sm">
+            A project by Pipaliya Group.
+          </p>
+
+        </div>
+      </div>
+
+
+      <!-- Card 2 -->
+      <div class="bg-[#a8896e] hover:scale-105 transition duration-500" data-aos="fade-up" data-aos-delay="200">
+
+        <img src="./src/project-2.jpg" class="w-full h-[320px] object-cover">
+
+        <div class="text-center text-white py-8 px-6">
+
+          <h3 class="text-xl font-semibold mb-2">
+            Saffron Bunglows
+          </h3>
+
+          <p class="text-sm font-semibold">By Shivam Developers</p>
+          <p class="text-sm mt-1">At.: Kangashiyali</p>
+          <p class="text-sm">Tal: Lodhika</p>
+
+        </div>
+      </div>
+
+
+      <!-- Card 3 -->
+      <div class="bg-[#a8896e] hover:scale-105 transition duration-500" data-aos="fade-up" data-aos-delay="400">
+
+        <img src="./src/project-3.jpg" class="w-full h-[320px] object-cover">
+
+        <div class="text-center text-white py-8 px-6">
+
+          <h3 class="text-xl font-semibold mb-2">
+            Saffron Bunglows - 2
+          </h3>
+
+          <p class="text-sm font-semibold">By Shivam Developers</p>
+          <p class="text-sm mt-1">At.: Kangashiyali</p>
+          <p class="text-sm">Tal: Lodhika</p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <section class="bg-[#3f3a4f] py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-start">
+
+      <div class="flex flex-col h-full">
+        <h2 class="text-4xl text-white font-serif mb-10" id="service">Our Services</h2>
+
+
+        <div class="flex gap-6 mb-8">
+          <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+            01
+          </div>
+          <p class="text-gray-200 leading-relaxed">
+            <span class="font-semibold text-white">Sale Deed: We draft and review sale deeds meticulously to ensure that
+              the transfer of property ownership is legally binding and transparent. Our expertise ensures that all
+              essential terms and conditions are accurately reflected to protect the interests of our clients.
+          </p>
+        </div>
+
+        <div class="flex gap-6 mb-8">
+          <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+            02
+          </div>
+          <p class="text-gray-200 leading-relaxed">
+            <span class="font-semibold text-white">Agreement to Sale: We assist clients in drafting, negotiating, and
+              finalizing agreements to sell property. Our services include thorough scrutiny of terms and conditions to
+              safeguard clients' rights and ensure compliance with legal requirements, facilitating smooth and secure
+              property transactions.
+          </p>
+        </div>
+
+        <div class="flex gap-6 mb-8">
+          <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+            03
+          </div>
+          <p class="text-gray-200 leading-relaxed">
+            <span class="font-semibold text-white">Power of Attorney: We offer guidance on drafting and executing power
+              of attorney documents, enabling clients to appoint representatives to act on their behalf in
+              property-related matters. Our legal expertise ensures that power of attorney documents are properly
+              structured and legally enforceable, empowering clients with effective delegation of authority.
+        </div>
+
+        <div class="flex gap-6">
+          <div class="w-16 h-16 bg-[#b79a7b] flex items-center justify-center text-white font-bold flex-shrink-0">
+            04
+          </div>
+          <p class="text-gray-200 leading-relaxed">
+            <span class="font-semibold text-white">Legal Advice on Agricultural Land: We provide specialized legal
+              advice on agricultural land transactions, addressing issues such as land use regulations. Our expertise in
+              rural property matters ensures that clients make informed decisions regarding the acquisition, sale, or
+              lease of agricultural land.
+        </div>
+      </div>
+
+      <div class="h-full">
+        <img src="./src/services-img-1.jpg" alt="Legal Service"
+          class="w-full h-full min-h-[500px] object-cover rounded" />
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-[#3f3a4f] py-16 text-center text-white">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <h2 class="text-5xl font-serif mb-2" id="team">Meet Our Team</h2>
+      <div class="w-16 h-0.5 bg-[#b79a7b] mx-auto mb-8"></div>
+
+      <p class="text-gray-200 max-w-5xl mx-auto leading-relaxed mb-16 text-sm md:text-base">
+        At Jayesh D. Pansara - Law Firm, our multidisciplinary team of legal experts excels in various fields including
+        civil, criminal, revenue, divorce, motor vehicle act, cheque return cases, and claims. We provide comprehensive
+        legal solutions, offering specialized counsel and effective representation tailored to meet the unique needs of
+        each client. Our commitment to excellence, combined with extensive experience and a client-focused approach,
+        ensures robust advocacy and successful outcomes in every legal challenge.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="flex flex-col items-center">
+          <img src="./src/i3.jpg" alt="Jayesh Pansara" class="w-full aspect-[4/5] object-cover mb-4 shadow-lg">
+          <h3 class="text-[#b79a7b] font-bold text-lg">Arjun Mehta</h3>
+          <p class="text-gray-300 text-sm italic">Advocate</p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <img src="./src/i4.avif" alt="Mukesh Gondaliya" class="w-full aspect-[4/5] object-cover mb-4 shadow-lg">
+          <h3 class="text-[#b79a7b] font-bold text-lg">Rohan Shah</h3>
+          <p class="text-gray-300 text-sm italic">Advocate</p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <img src="./src/i5.avif" alt="Satyajit Bhatti" class="w-full aspect-[4/5] object-cover mb-4 shadow-lg">
+          <h3 class="text-[#b79a7b] font-bold text-lg">Karan Desai</h3>
+          <p class="text-gray-300 text-sm italic">Advocate</p>
+        </div>
+
+        <div class="flex flex-col items-center">
+          <img src="./src/i6.jpg" alt="Priyank Bhatt" class="w-full aspect-[4/5] object-cover mb-4 shadow-lg">
+          <h3 class="text-[#b79a7b] font-bold text-lg">Neel Joshi</h3>
+          <p class="text-gray-300 text-sm italic">Advocate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#3f3a4f] py-20">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+      <div class="relative">
+        <img src="./src/portfolio-1.jpg" alt="Lawyer at desk" class="w-full h-auto object-cover rounded shadow-2xl" />
+      </div>
+
+      <div class="text-white">
+        <h2 class="text-5xl font-serif mb-4">Our Portfolio</h2>
+
+        <div class="w-20 h-1 bg-[#b79a7b] mb-8"></div>
+
+        <p class="text-gray-200 leading-relaxed text-lg max-w-lg">
+          Our portfolio showcases successful outcomes and testimonials from clients
+          who have benefited from our expertise in resolving property-related legal
+          matters. It highlights our track record of delivering reliable advice,
+          diligent representation, and favorable results across various aspects of
+          property law, establishing us as a trusted partner in safeguarding our
+          clients' property interests.
+        </p>
+      </div>
+    </div>
+  </section>
+  <section class="bg-[#3f3a4f] py-20 relative font-sans overflow-hidden">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <div class="text-center mb-12">
+        <h2 class="text-5xl text-white font-serif mb-4">Testimonial</h2>
+        <div class="w-20 h-0.5 bg-[#b79a7b] mx-auto"></div>
+      </div>
+
+      <div class="relative group">
+        <button onclick="manualScroll('left')"
+          class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 w-12 h-12 bg-gray-400/80 rounded-full flex items-center justify-center text-black shadow-lg hover:bg-white z-30 opacity-0 group-hover:opacity-100 transition-all">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor"
+            class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+          </svg>
+        </button>
+
+        <div id="testimonialSlider" class="flex flex-nowrap gap-6 overflow-x-auto pb-8 no-scrollbar">
+          <div class="testimonial-card min-w-[300px] md:min-w-[380px] bg-[#222222] p-8 rounded-lg shadow-xl">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold">A
+              </div>
+              <div>
+                <h4 class="text-white font-bold leading-none">Ritesh Vora</h4><span class="text-gray-400 text-xs">2
+                  days ago</span>
+              </div>
+            </div>
+            <div class="flex text-yellow-500 mb-4 text-xl">★★★★★</div>
+            <p class="text-gray-300 text-sm leading-relaxed">Very good consultant for property related matters.
+              Jayeshbhai listens your concern carefully.</p>
+          </div>
+
+          <div
+            class="testimonial-card min-w-[300px] md:min-w-[380px] bg-[#6] p-8 rounded-lg shadow-xl border-b-4 border-[#b79a7b]">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 bg-orange-800 rounded-full flex items-center justify-center text-white font-bold">S
+              </div>
+              <div>
+                <h4 class="text-white font-bold leading-none">Meera Patel</h4><span class="text-gray-400 text-xs">2
+                  days ago</span>
+              </div>
+            </div>
+            <div class="flex text-yellow-500 mb-4 text-xl">★★★★★</div>
+            <p class="text-gray-300 text-sm leading-relaxed">Advocate Jayesh D. Pansara provides expert legal advice
+              with honesty and precision.</p>
+          </div>
+
+          <div class="testimonial-card min-w-[300px] md:min-w-[380px] bg-[#222222] p-8 rounded-lg shadow-xl">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="w-12 h-12 bg-indigo-700 rounded-full flex items-center justify-center text-white font-bold">J
+              </div>
+              <div>
+                <h4 class="text-white font-bold leading-none">Vivek Shah</h4><span class="text-gray-400 text-xs">6
+                  days ago</span>
+              </div>
+            </div>
+            <div class="flex text-yellow-500 mb-4 text-xl">★★★★★</div>
+            <p class="text-gray-300 text-sm leading-relaxed">Excellent service Best advice Superb knowledge Highly
+              recommend for property work.</p>
+          </div>
+        </div>
+
+        <button onclick="manualScroll('right')"
+          class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 w-12 h-12 bg-gray-400/80 rounded-full flex items-center justify-center text-black shadow-lg hover:bg-white z-30 opacity-0 group-hover:opacity-100 transition-all">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor"
+            class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-[#3f3a4f] py-16 text-white font-sans" id="contact">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+
+      <div>
+        <h2 class="text-5xl font-serif mb-3 tracking-wide">Our Contact</h2>
+        <div class="w-20 h-0.5 bg-[#b79a7b] mb-10"></div>
+
+        <ul class="space-y-6 text-gray-300">
+          <li class="flex items-center gap-4">
+            <div class="p-3 bg-gray-500/20 rounded-full text-[#b79a7b]">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" class="w-6 h-6 text-[#FEFEFE]">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
+              </svg>
+            </div>
+            <span class="text-xl text-[#FEFEFE]">1-234-567-101</span>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <div class="p-3 bg-gray-500/20 rounded-full ">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" class="w-6 h-6 text-[#FEFEFE] ">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+              </svg>
+            </div>
+            <a href="http://www.aureliacl.com" target="_blank"
+              class="text-[#FEFEFE] hover:text-white text-lg">www.aureliacl.com</a>
+          </li>
+
+          <li class="flex items-center gap-4">
+            <div class="p-3 bg-gray-500/20 rounded-full text-[#FEFEFE]">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" class="w-6 h-6 ">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+              </svg>
+            </div>
+            <a href="#" class="text-[#FEFEFE] text-lg">contact@aureliacl.com</a>
+          </li>
+
+          <li class="flex items-start gap-4">
+            <div class="p-3 bg-gray-500/20 rounded-full text-[#b79a7b] mt-1 flex-shrink-0 ">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" class="w-6 h-6 text-[#FEFEFE]">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+              </svg>
+            </div>
+            <p class="text-lg leading-relaxed max-w-md text-[#FEFEFE]">404, Cyber Heights, Sector 42, Near Tech Park,
+              Bengaluru, Karnataka - 560100</p>
+          </li>
+        </ul>
+
+        <div class="mt-12 rounded-lg overflow-hidden border border-gray-600 shadow-xl max-w-xl">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14767.141549727453!2d70.76866160161474!3d22.28585973801826!2m3!1f0!2f0!3f0!3m2!1i1024!2i1024!2m3!1s0x3959ca187796d499%3A0xc3f8379f8644558e!2sJayesh%20D.%20Pansara!5e0!3m2!1sen!2sin!4v1709400000000!5m2!1sen!2sin"
+            width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <div class="relative flex justify-center h-full">
+        <img src="./src/contact-img.jpg" alt="Scales of Justice"
+          class="w-full max-w-md md:max-w-none h-full object-cover rounded-lg shadow-2xl" />
+
+        <a href="#" class="fixed bottom-6 right-6 z-50 hover:scale-110 transition-transform">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"
+            class="w-16 h-16 drop-shadow-xl" />
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-[#3f3a4f] py-20 text-white font-sans">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+      <div class="flex flex-col items-start md:items-start">
+        <h2 class="text-6xl md:text-7xl font-serif mb-4">Thank You</h2>
+        <div class="w-24 h-0.5 bg-[#b79a7b]"></div>
+      </div>
+
+      <div class="text-gray-200 text-sm md:text-base leading-relaxed">
+        <p>
+          You can contact us for any legal matters, Specially related to property, including
+          representation in government offices in Rajkot, Junagadh, and Jamnagar. We have
+          established connections and expertise in these areas. Additionally, we can assist you in
+          connecting with builders and real estate agents. Please feel free to reach out to us for
+          any assistance you may require in the realm of real estate.
+        </p>
+      </div>
+      <footer class="col-span-2 w-full flex justify-center items-center mt-12">
+        <div class="text-center text-gray-400 text-lg ">
+          &copy; by
+          <a href="https://www.kingtechnology.in/" class="text-white hover:underline" target="_blank">
+            kingtechnology
+          </a>. All rights reserved.
+        </div>
+      </footer>
+
+    </div>
+  </section>
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute("href"));
+        const targetPosition = target.offsetTop - 80; // navbar space
+        const startPosition = window.pageYOffset;
+        const distance = targetPosition - startPosition;
+        const duration = 900; // total scroll time
+        let start = null;
+
+        function animation(currentTime) {
+          if (start === null) start = currentTime;
+          const timeElapsed = currentTime - start;
+
+          const run = easeOutCubic(timeElapsed, startPosition, distance, duration);
+          window.scrollTo(0, run);
+
+          if (timeElapsed < duration) requestAnimationFrame(animation);
+        }
+
+        function easeOutCubic(t, b, c, d) {
+          t /= d;
+          t--;
+          return c * (t * t * t + 1) + b;
+        }
+
+        requestAnimationFrame(animation);
+      });
+    });
+  </script>
+  <script>
+    const slider = document.getElementById('testimonialSlider');
+    const originalCards = slider.innerHTML;
+    slider.innerHTML += originalCards;
+
+    let isPaused = false;
+
+
+    function startAutoScroll() {
+      if (!isPaused) {
+        slider.scrollLeft += 1;
+
+
+        if (slider.scrollLeft >= slider.scrollWidth / 2) {
+          slider.scrollLeft = 0;
+        }
+      }
+    }
+
+    let autoScrollInterval = setInterval(startAutoScroll, 30);
+
+    function manualScroll(direction) {
+      isPaused = true;
+      const scrollStep = 400;
+
+      if (direction === 'left') {
+
+        if (slider.scrollLeft <= 0) {
+          slider.scrollLeft = slider.scrollWidth / 2;
+        }
+        slider.scrollBy({ left: -scrollStep, behavior: 'smooth' });
+      } else {
+        slider.scrollBy({ left: scrollStep, behavior: 'smooth' });
+      }
+
+      setTimeout(() => { isPaused = false; }, 2000);
+    }
+
+
+    slider.addEventListener('mouseenter', () => isPaused = true);
+    slider.addEventListener('mouseleave', () => isPaused = false);
+  </script>
+
+  <style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+</body>
+
+</html>
